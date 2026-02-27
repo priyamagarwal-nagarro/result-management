@@ -1,0 +1,13 @@
+body {
+    background-color: #ffffff;
+}
+
+.header {
+    background-color: #9be0b5;
+    padding: 10px;
+    font-weight: 600;
+}
+
+label {
+    font-weight: 500;
+}
